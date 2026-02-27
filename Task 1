@@ -1,0 +1,43 @@
+using System;
+
+class GameSuite
+{
+	static void Main(string[] args)
+	{
+		bool running = true;
+		while (running)
+		{
+			Console.Clear();
+			Console.WriteLine("--- MULTI-GAME CONSOLE SUITE ---");
+			Console.WriteLine("1. Naughts and Crosses (PvP)");
+			Console.WriteLine("2. Rock, Paper, Scissors (PvC)");
+			Console.WriteLine("3. Exit");
+			Console.Write("\nSelect an option: ");
+			string choice = Console.ReadLine();
+			switch (choice)
+			{
+				case "1":
+					PlayNC();
+					break;
+				case "2":
+					PlayRPS();
+					break;
+				case "3":
+					running = false;
+					break;
+				default:
+					Console.WriteLine("Invalid selection. Press any key to try again.");
+					Console.ReadKey();
+					break;
+			}
+		}
+	}
+
+	static void PlayNC()
+	{
+	}
+
+	static void PlayRPS()
+	{
+	}
+}
